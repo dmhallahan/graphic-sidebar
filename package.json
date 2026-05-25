@@ -4,7 +4,7 @@
   "description": "pretty art in sidebar",
   "version": "0.0.1",
   "publisher": "davidhallahan",
-  "repository": "",
+  "repository": "https://github.com/dmhallahan/graphic-sidebar",
   "engines": {
     "vscode": "^1.120.0"
   },
